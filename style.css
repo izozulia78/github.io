@@ -1,0 +1,50 @@
+/* Загальні стилі */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #286341;
+  color: white;
+}
+
+
+/* Шапка */
+header {
+  background: yellow;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+}
+
+
+/* Основний контент */
+main {
+  padding: 20px;
+}
+
+
+h2 {
+  color: darkblue;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+}
+
+
+/* Підвал */
+footer {
+  background: #633a66;
+  color: #aaa;
+  text-align: center;
+  padding: 10px;
+}
